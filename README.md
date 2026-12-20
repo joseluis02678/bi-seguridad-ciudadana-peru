@@ -78,7 +78,7 @@ Contraste entre tasa oficial SIDPOL (**276.7 ×10k hab.**) y victimización real
 ![Cifra Oculta ENAPRES](assets/03_cifra_oculta_enapres.png)
 
 ### 4. Presupuesto y Eficiencia en Seguridad Ciudadana (MEF — PP0030)
-Seguimiento de PIM asignado (**S/ 20.63 mil millones**), Devengado ejecutado (**S/ 18.9 mil millones**), avance vs. meta $\ge 95\,\%$ (**91.7 %**), gasto per cápita (**S/ 184.99**), matriz de **4 cuadrantes de eficiencia territorial** (Gasto per Cápita vs. Tasa Delictiva) y estacionalidad mensual (efecto fin de año).
+Seguimiento de PIM asignado (**S/ 20.63 mil millones**), Devengado ejecutado (**S/ 18.9 mil millones**), avance vs. meta ≥ 95 % (**91.7 %**), gasto per cápita (**S/ 184.99**), matriz de **4 cuadrantes de eficiencia territorial** (Gasto per Cápita vs. Tasa Delictiva) y estacionalidad mensual (efecto fin de año).
 
 ![Presupuesto PP0030](assets/04_presupuesto_pp0030.png)
 
