@@ -1,0 +1,1086 @@
+<style type="text/css">
+	
+body
+{
+	font-weight: normal;
+	font-size: 0.7em;
+	word-spacing: normal;
+	text-transform: none;
+	font-family: Arial, Verdana, Helvetica, sans-serif;
+	letter-spacing: normal;
+	background-color: #ffffff;
+	padding: 0px;
+	margin: 0px;
+	height: 100%;
+	left: 0px;
+	right: 0px;
+	border: 0px;
+}
+
+/* Panel Historial */
+#PnlHistory
+{    
+    background-color: #ffffff;
+}
+
+.History
+{
+    width: 100%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: solid 1px #dddddd;
+}
+
+.History tr
+{
+    height: 20px;
+}
+
+.History tr.alt
+{
+}
+
+.History td
+{
+    border-left: solid 1px #dddddd;
+    border-right: solid 1px #dddddd;
+}
+/* Panel Historial - Fin */
+
+/* Panel Datos */
+#PnlData
+{
+    background-color: #ffffff;
+}
+
+.MapTable
+{
+    background-color: #3a6ea5;
+    color: #ffffff;
+    border-collapse: collapse;
+    border-width: 0px;
+}
+
+.MapTable tr
+{
+    height: 18px;
+}
+
+.MapTable td
+{
+    border: solid 1px #dddddd;
+    text-align: center;
+    font-weight: bold;
+    vertical-align: middle;
+}
+
+.Data
+{    
+    width: 100%;
+    border-collapse: collapse;
+    border-width: 0px;
+}
+
+.Data tr
+{
+    cursor: pointer;    
+    height: 22px;
+    text-align: right;
+}
+
+.Data tr.alt
+{
+}
+
+.Data tr.More
+{
+    text-align: left;
+    height: auto;
+    background-color: #f1f1f1;    
+}
+
+.Data tr.More td
+{
+    padding-left: 4px;
+}
+
+.Data td
+{
+    border: solid 1px #dddddd;
+}
+/* Panel Datos - Fin */
+
+/* Cabecera */
+#hd
+{
+    font-size: 8pt;   
+}
+
+#hd .title
+{
+    font-size: 12pt;
+    font-weight: bold;
+    font-family: Verdana;
+}
+
+#hd .subtitle
+{
+    font-size: 8pt;
+    font-family: Verdana;
+}
+
+#hd .fecha
+{
+    font-size: 8pt;
+}
+
+#hd span.value
+{
+    font-size: 10pt;
+}
+
+/* Cabecera - End */
+</style><body>
+	<table id="hd">
+		<tr>
+			<td colspan="9"><div class='title'><img src='../Images/Transparencia.gif' alt='' height='40' /><br /><br />Consulta Amigable</div><div class='subtitle'>Consulta de Ejecución del Gasto</div><br /><div class='fecha'>Fecha de la Consulta: 15-diciembre-2026</div><br /><b>Año de Ejecución: <span class='value'>2025</span><br />Incluye: <span class='value'>Actividades y Proyectos</span></b></td>
+		</tr>
+	</table>
+	
+                    <table class="History" cellspacing="0" cellpadding="1">
+                
+                    <tr align="right">
+                        
+                        <td align="left" style="font-size: 7pt; width: auto">
+                            TOTAL
+                            
+                            
+                            
+                            
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            251,801,045,185
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            272,450,859,407
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            263,078,354,067
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            258,771,064,634
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            256,944,224,674
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            253,672,808,408
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap">
+                            253,253,353,004
+                        </td>
+                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;93.1</td>
+                    </tr>
+                
+                    <tr align="right" class="alt">
+                        
+                        <td align="left" style="font-size: 7pt; width: auto" tabindex="9">
+                            Categoría Presupuestal 0030: REDUCCION DE DELITOS Y FALTAS QUE AFECTAN LA SEGURIDAD CIUDADANA
+                            
+                            
+                            
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="10">
+                            5,388,417,747
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="11">
+                            6,468,562,438
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="12">
+                            6,321,562,966
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="13">
+                            6,271,712,015
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="14">
+                            6,250,219,361
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="15">
+                            6,207,072,979
+                        </td>
+                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="16">
+                            6,206,670,126
+                        </td>
+                        <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;96.0</td>
+                    </tr>
+                
+                    </table>
+                <table id="ctl00_CPH1_Mt0" class="MapTable" style="width:100%;">
+		<tr id="ctl00_CPH1_Mt0_Row0">
+			<td id="ctl00_CPH1_Mt0_td1" title="Concepto" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td1&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="cursor:hand;">Departamento (Meta)</td><td id="ctl00_CPH1_Mt0_td2" title="Presupuesto Institucional de Apertura" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td2&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIA</td><td id="ctl00_CPH1_Mt0_td3" title="Presupuesto Institucional Modificado" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td3&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIM</td><td id="ctl00_CPH1_Mt0_td9" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td9&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Certificación</td><td id="ctl00_CPH1_Mt0_td4" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td4&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Compromiso Anual</td><td id="ctl00_CPH1_Mt0_TableCell1" title="Ejecución de Gastos en las diferentes fases" colspan="3">
+                                Ejecución
+                                </td><td id="ctl00_CPH1_Mt0_td8" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td8&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:50px;cursor:hand;">Avance %&nbsp;
+                            </td>
+		</tr><tr id="ctl00_CPH1_Mt0_Row1">
+			<td id="ctl00_CPH1_Mt0_td5" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td5&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Atención de Compromiso Mensual&nbsp;
+                            </td><td id="ctl00_CPH1_Mt0_td6" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td6&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">Devengado&nbsp;
+                            </td><td id="ctl00_CPH1_Mt0_td7" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td7&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">Girado&nbsp;
+                            </td>
+		</tr>
+	</table>
+                            <table class="Data" cellspacing="0" cellpadding="1">
+                        
+                            <tr id="tr0" onclick='kCod="01";tr_clk(0, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left" style="width: auto">
+                                    01: AMAZONAS
+                                    
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    57,792,612
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    69,238,958
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    68,667,843
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    68,551,782
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    68,454,420
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    67,791,438
+                                </td>
+                                <td style="white-space: nowrap; width: 100px">
+                                    67,790,090
+                                </td>
+                                <td style="white-space: nowrap; width: 50px">&nbsp;
+                                    97.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr1" onclick='kCod="02";tr_clk(1, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    02: ANCASH
+                                    
+                                </td>
+                                <td>
+                                    180,506,873
+                                </td>
+                                <td>
+                                    229,539,692
+                                </td>
+                                <td>
+                                    226,984,352
+                                </td>
+                                <td>
+                                    221,790,293
+                                </td>
+                                <td>
+                                    221,286,569
+                                </td>
+                                <td>
+                                    219,900,647
+                                </td>
+                                <td>
+                                    219,870,465
+                                </td>
+                                <td>&nbsp;
+                                    95.8
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr2" onclick='kCod="03";tr_clk(2, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    03: APURIMAC
+                                    
+                                </td>
+                                <td>
+                                    71,111,148
+                                </td>
+                                <td>
+                                    83,277,659
+                                </td>
+                                <td>
+                                    82,238,587
+                                </td>
+                                <td>
+                                    81,726,623
+                                </td>
+                                <td>
+                                    81,686,813
+                                </td>
+                                <td>
+                                    81,523,070
+                                </td>
+                                <td>
+                                    81,521,490
+                                </td>
+                                <td>&nbsp;
+                                    97.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr3" onclick='kCod="04";tr_clk(3, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    04: AREQUIPA
+                                    
+                                </td>
+                                <td>
+                                    293,964,098
+                                </td>
+                                <td>
+                                    355,100,040
+                                </td>
+                                <td>
+                                    349,796,247
+                                </td>
+                                <td>
+                                    347,731,501
+                                </td>
+                                <td>
+                                    346,896,851
+                                </td>
+                                <td>
+                                    345,066,869
+                                </td>
+                                <td>
+                                    344,937,065
+                                </td>
+                                <td>&nbsp;
+                                    97.2
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr4" onclick='kCod="05";tr_clk(4, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    05: AYACUCHO
+                                    
+                                </td>
+                                <td>
+                                    65,475,551
+                                </td>
+                                <td>
+                                    79,711,795
+                                </td>
+                                <td>
+                                    78,318,690
+                                </td>
+                                <td>
+                                    78,144,935
+                                </td>
+                                <td>
+                                    78,052,594
+                                </td>
+                                <td>
+                                    77,824,297
+                                </td>
+                                <td>
+                                    77,822,921
+                                </td>
+                                <td>&nbsp;
+                                    97.6
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr5" onclick='kCod="06";tr_clk(5, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    06: CAJAMARCA
+                                    
+                                </td>
+                                <td>
+                                    143,903,259
+                                </td>
+                                <td>
+                                    166,717,607
+                                </td>
+                                <td>
+                                    160,344,906
+                                </td>
+                                <td>
+                                    159,909,239
+                                </td>
+                                <td>
+                                    159,683,567
+                                </td>
+                                <td>
+                                    158,778,294
+                                </td>
+                                <td>
+                                    158,776,065
+                                </td>
+                                <td>&nbsp;
+                                    95.2
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr6" onclick='kCod="07";tr_clk(6, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    07: PROVINCIA CONSTITUCIONAL DEL CALLAO
+                                    
+                                </td>
+                                <td>
+                                    176,418,348
+                                </td>
+                                <td>
+                                    266,506,048
+                                </td>
+                                <td>
+                                    260,067,936
+                                </td>
+                                <td>
+                                    257,665,246
+                                </td>
+                                <td>
+                                    256,017,517
+                                </td>
+                                <td>
+                                    247,534,738
+                                </td>
+                                <td>
+                                    247,533,989
+                                </td>
+                                <td>&nbsp;
+                                    92.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr7" onclick='kCod="08";tr_clk(7, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    08: CUSCO
+                                    
+                                </td>
+                                <td>
+                                    280,412,445
+                                </td>
+                                <td>
+                                    351,756,734
+                                </td>
+                                <td>
+                                    347,519,088
+                                </td>
+                                <td>
+                                    345,256,797
+                                </td>
+                                <td>
+                                    344,355,159
+                                </td>
+                                <td>
+                                    342,454,089
+                                </td>
+                                <td>
+                                    342,426,975
+                                </td>
+                                <td>&nbsp;
+                                    97.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr8" onclick='kCod="09";tr_clk(8, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    09: HUANCAVELICA
+                                    
+                                </td>
+                                <td>
+                                    43,842,086
+                                </td>
+                                <td>
+                                    57,779,850
+                                </td>
+                                <td>
+                                    57,244,593
+                                </td>
+                                <td>
+                                    57,050,752
+                                </td>
+                                <td>
+                                    56,036,462
+                                </td>
+                                <td>
+                                    55,895,774
+                                </td>
+                                <td>
+                                    55,895,774
+                                </td>
+                                <td>&nbsp;
+                                    96.7
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr9" onclick='kCod="10";tr_clk(9, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    10: HUANUCO
+                                    
+                                </td>
+                                <td>
+                                    98,966,403
+                                </td>
+                                <td>
+                                    116,021,624
+                                </td>
+                                <td>
+                                    113,648,247
+                                </td>
+                                <td>
+                                    113,391,227
+                                </td>
+                                <td>
+                                    113,094,157
+                                </td>
+                                <td>
+                                    112,968,204
+                                </td>
+                                <td>
+                                    112,964,539
+                                </td>
+                                <td>&nbsp;
+                                    97.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr10" onclick='kCod="11";tr_clk(10, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    11: ICA
+                                    
+                                </td>
+                                <td>
+                                    145,412,873
+                                </td>
+                                <td>
+                                    166,242,977
+                                </td>
+                                <td>
+                                    163,241,045
+                                </td>
+                                <td>
+                                    160,888,359
+                                </td>
+                                <td>
+                                    160,152,819
+                                </td>
+                                <td>
+                                    158,850,116
+                                </td>
+                                <td>
+                                    158,848,570
+                                </td>
+                                <td>&nbsp;
+                                    95.6
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr11" onclick='kCod="12";tr_clk(11, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    12: JUNIN
+                                    
+                                </td>
+                                <td>
+                                    180,682,735
+                                </td>
+                                <td>
+                                    226,941,942
+                                </td>
+                                <td>
+                                    223,599,494
+                                </td>
+                                <td>
+                                    222,413,150
+                                </td>
+                                <td>
+                                    221,993,904
+                                </td>
+                                <td>
+                                    220,395,064
+                                </td>
+                                <td>
+                                    220,386,715
+                                </td>
+                                <td>&nbsp;
+                                    97.1
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr12" onclick='kCod="13";tr_clk(12, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    13: LA LIBERTAD
+                                    
+                                </td>
+                                <td>
+                                    211,647,565
+                                </td>
+                                <td>
+                                    265,091,118
+                                </td>
+                                <td>
+                                    259,894,998
+                                </td>
+                                <td>
+                                    255,521,095
+                                </td>
+                                <td>
+                                    252,646,664
+                                </td>
+                                <td>
+                                    251,438,429
+                                </td>
+                                <td>
+                                    251,434,754
+                                </td>
+                                <td>&nbsp;
+                                    94.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr13" onclick='kCod="14";tr_clk(13, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    14: LAMBAYEQUE
+                                    
+                                </td>
+                                <td>
+                                    192,293,870
+                                </td>
+                                <td>
+                                    229,390,645
+                                </td>
+                                <td>
+                                    226,512,260
+                                </td>
+                                <td>
+                                    224,419,033
+                                </td>
+                                <td>
+                                    223,778,499
+                                </td>
+                                <td>
+                                    222,226,715
+                                </td>
+                                <td>
+                                    222,222,166
+                                </td>
+                                <td>&nbsp;
+                                    96.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr14" onclick='kCod="15";tr_clk(14, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    15: LIMA
+                                    
+                                </td>
+                                <td>
+                                    2,295,738,318
+                                </td>
+                                <td>
+                                    2,623,475,136
+                                </td>
+                                <td>
+                                    2,539,257,540
+                                </td>
+                                <td>
+                                    2,523,734,253
+                                </td>
+                                <td>
+                                    2,518,957,314
+                                </td>
+                                <td>
+                                    2,502,790,976
+                                </td>
+                                <td>
+                                    2,502,707,838
+                                </td>
+                                <td>&nbsp;
+                                    95.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr15" onclick='kCod="16";tr_clk(15, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    16: LORETO
+                                    
+                                </td>
+                                <td>
+                                    97,705,826
+                                </td>
+                                <td>
+                                    109,889,256
+                                </td>
+                                <td>
+                                    108,502,496
+                                </td>
+                                <td>
+                                    108,258,077
+                                </td>
+                                <td>
+                                    108,115,513
+                                </td>
+                                <td>
+                                    107,628,570
+                                </td>
+                                <td>
+                                    107,627,194
+                                </td>
+                                <td>&nbsp;
+                                    97.9
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr16" onclick='kCod="17";tr_clk(16, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    17: MADRE DE DIOS
+                                    
+                                </td>
+                                <td>
+                                    26,556,244
+                                </td>
+                                <td>
+                                    37,420,038
+                                </td>
+                                <td>
+                                    36,782,123
+                                </td>
+                                <td>
+                                    35,350,216
+                                </td>
+                                <td>
+                                    35,270,450
+                                </td>
+                                <td>
+                                    35,162,397
+                                </td>
+                                <td>
+                                    35,161,481
+                                </td>
+                                <td>&nbsp;
+                                    94.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr17" onclick='kCod="18";tr_clk(17, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    18: MOQUEGUA
+                                    
+                                </td>
+                                <td>
+                                    52,306,711
+                                </td>
+                                <td>
+                                    45,746,369
+                                </td>
+                                <td>
+                                    44,001,445
+                                </td>
+                                <td>
+                                    43,370,776
+                                </td>
+                                <td>
+                                    43,226,979
+                                </td>
+                                <td>
+                                    42,992,404
+                                </td>
+                                <td>
+                                    42,976,985
+                                </td>
+                                <td>&nbsp;
+                                    94.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr18" onclick='kCod="19";tr_clk(18, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    19: PASCO
+                                    
+                                </td>
+                                <td>
+                                    28,191,655
+                                </td>
+                                <td>
+                                    37,973,448
+                                </td>
+                                <td>
+                                    36,138,125
+                                </td>
+                                <td>
+                                    35,850,943
+                                </td>
+                                <td>
+                                    35,756,598
+                                </td>
+                                <td>
+                                    35,686,887
+                                </td>
+                                <td>
+                                    35,685,874
+                                </td>
+                                <td>&nbsp;
+                                    94.0
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr19" onclick='kCod="20";tr_clk(19, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    20: PIURA
+                                    
+                                </td>
+                                <td>
+                                    254,274,659
+                                </td>
+                                <td>
+                                    304,171,504
+                                </td>
+                                <td>
+                                    300,568,005
+                                </td>
+                                <td>
+                                    297,679,295
+                                </td>
+                                <td>
+                                    295,384,442
+                                </td>
+                                <td>
+                                    293,083,549
+                                </td>
+                                <td>
+                                    293,039,381
+                                </td>
+                                <td>&nbsp;
+                                    96.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr20" onclick='kCod="21";tr_clk(20, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    21: PUNO
+                                    
+                                </td>
+                                <td>
+                                    160,055,495
+                                </td>
+                                <td>
+                                    191,025,041
+                                </td>
+                                <td>
+                                    189,542,143
+                                </td>
+                                <td>
+                                    187,040,820
+                                </td>
+                                <td>
+                                    186,116,556
+                                </td>
+                                <td>
+                                    185,943,394
+                                </td>
+                                <td>
+                                    185,923,360
+                                </td>
+                                <td>&nbsp;
+                                    97.3
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr21" onclick='kCod="22";tr_clk(21, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    22: SAN MARTIN
+                                    
+                                </td>
+                                <td>
+                                    127,446,676
+                                </td>
+                                <td>
+                                    152,357,781
+                                </td>
+                                <td>
+                                    150,398,538
+                                </td>
+                                <td>
+                                    149,520,817
+                                </td>
+                                <td>
+                                    147,580,466
+                                </td>
+                                <td>
+                                    146,832,047
+                                </td>
+                                <td>
+                                    146,825,158
+                                </td>
+                                <td>&nbsp;
+                                    96.4
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr22" onclick='kCod="23";tr_clk(22, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    23: TACNA
+                                    
+                                </td>
+                                <td>
+                                    89,560,898
+                                </td>
+                                <td>
+                                    131,901,695
+                                </td>
+                                <td>
+                                    130,792,197
+                                </td>
+                                <td>
+                                    130,115,168
+                                </td>
+                                <td>
+                                    129,862,292
+                                </td>
+                                <td>
+                                    129,054,461
+                                </td>
+                                <td>
+                                    129,049,325
+                                </td>
+                                <td>&nbsp;
+                                    97.8
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr23" onclick='kCod="24";tr_clk(23, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    24: TUMBES
+                                    
+                                </td>
+                                <td>
+                                    50,798,122
+                                </td>
+                                <td>
+                                    80,868,417
+                                </td>
+                                <td>
+                                    78,735,013
+                                </td>
+                                <td>
+                                    78,354,584
+                                </td>
+                                <td>
+                                    78,120,107
+                                </td>
+                                <td>
+                                    77,742,577
+                                </td>
+                                <td>
+                                    77,740,731
+                                </td>
+                                <td>&nbsp;
+                                    96.1
+                                </td>
+                            </tr>
+                            
+                        
+                            <tr class="alt" id="tr24" onclick='kCod="25";tr_clk(24, this)'
+                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
+                                
+                                <td align="left">
+                                    25: UCAYALI
+                                    
+                                </td>
+                                <td>
+                                    63,353,277
+                                </td>
+                                <td>
+                                    90,417,064
+                                </td>
+                                <td>
+                                    88,767,054
+                                </td>
+                                <td>
+                                    87,977,035
+                                </td>
+                                <td>
+                                    87,692,651
+                                </td>
+                                <td>
+                                    87,507,974
+                                </td>
+                                <td>
+                                    87,501,222
+                                </td>
+                                <td>&nbsp;
+                                    96.8
+                                </td>
+                            </tr>
+                            
+                        
+                            </table>
+                        
+</body>

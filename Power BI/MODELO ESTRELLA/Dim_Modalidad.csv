@@ -1,0 +1,8 @@
+Modalidad_ID,Modalidad,Grupo_Delictivo,Nivel_Severidad,Orden_Visual
+1,Hurto,Patrimonial,Medio,1
+2,Robo,Patrimonial Violento,Alto,2
+3,Extorsión,Crimen Organizado / Alto Impacto,Crítico,3
+4,Secuestro,Crimen Organizado / Alto Impacto,Crítico,4
+5,Estafa,Fraude / Económico,Medio,5
+6,Violencia contra la mujer e integrantes,Violencia Familiar / Género,Alto,6
+7,Otros,Otras Modalidades,Bajo-Medio,7
